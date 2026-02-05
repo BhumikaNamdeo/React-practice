@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#dark{
+  background-color: rgb(117, 134, 185);
+  color: rgb(176, 224, 224);
+}
+#light{
+  color: rgb(117, 134, 185);
+  background-color: rgb(176, 224, 224);
+}
